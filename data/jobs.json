@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-27T15:42:35.778439+00:00",
+  "updated": "2026-11-28T14:38:59.599896+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 42,
-      "relevant": 6
+      "retrieved": 44,
+      "relevant": 7
     },
     {
       "source": "Michael Page",
@@ -63,7 +63,7 @@
     {
       "source": "Relevent Football Partners",
       "state": "ok",
-      "retrieved": 7,
+      "retrieved": 8,
       "relevant": 1
     },
     {
@@ -93,7 +93,7 @@
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 38,
+      "retrieved": 37,
       "relevant": 0
     },
     {
@@ -164,6 +164,22 @@
   ],
   "jobs": [
     {
+      "id": "d543bed253f8ea1fe802",
+      "company": "Global Sports Jobs",
+      "title": "Director, Hospitality & Events",
+      "url": "https://www.globalsportsjobs.com/jobs/853d3dcb-d5dc-4533-a23d-336858f8cdea",
+      "location": "United Kingdom",
+      "description": "Director, Hospitality & Events",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "status": "active",
+      "source": "external"
+    },
+    {
       "id": "dce9420f4bcf8b9279f3",
       "company": "Global Sports Jobs",
       "title": "Head of Live Operations",
@@ -175,7 +191,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-26T15:54:25.567251+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "external"
     },
@@ -191,7 +207,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-14T06:37:12.350183+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +223,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-27T15:42:35.778439+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +239,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-24T16:36:24.787952+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "external"
     },
@@ -239,7 +255,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-24T16:36:24.787952+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "external"
     },
@@ -255,7 +271,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-25T16:18:58.149158+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "external"
     },
@@ -271,7 +287,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-04T06:48:22.223203+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -287,7 +303,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T10:30:04.421244+00:00",
-      "last_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "active",
       "source": "greenhouse"
     },
