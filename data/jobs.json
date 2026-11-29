@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-28T14:38:59.599896+00:00",
+  "updated": "2026-11-29T14:39:21.219005+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 44,
-      "relevant": 7
+      "retrieved": 43,
+      "relevant": 6
     },
     {
       "source": "Michael Page",
@@ -175,7 +175,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "external"
     },
@@ -191,7 +191,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-26T15:54:25.567251+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +207,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-14T06:37:12.350183+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +223,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-27T15:42:35.778439+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "external"
     },
@@ -239,23 +239,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-24T16:36:24.787952+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "976e3b1443d4a4a591ca",
-      "company": "Global Sports Jobs",
-      "title": "Venue Operations Team Lead",
-      "url": "https://www.globalsportsjobs.com/jobs/b4595507-8e11-4aef-b518-b4059e240c67",
-      "location": "United Kingdom",
-      "description": "Venue Operations Team Lead",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-24T16:36:24.787952+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "external"
     },
@@ -271,7 +255,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-25T16:18:58.149158+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "external"
     },
@@ -287,7 +271,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-04T06:48:22.223203+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -303,7 +287,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T10:30:04.421244+00:00",
-      "last_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-11-29T14:39:21.219005+00:00",
       "status": "active",
       "source": "greenhouse"
     },
@@ -720,6 +704,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-07T06:33:44.938651+00:00",
       "last_seen": "2026-11-12T06:50:02.066052+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "976e3b1443d4a4a591ca",
+      "company": "Global Sports Jobs",
+      "title": "Venue Operations Team Lead",
+      "url": "https://www.globalsportsjobs.com/jobs/b4595507-8e11-4aef-b518-b4059e240c67",
+      "location": "United Kingdom",
+      "description": "Venue Operations Team Lead",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-24T16:36:24.787952+00:00",
+      "last_seen": "2026-11-28T14:38:59.599896+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
