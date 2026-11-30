@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T14:39:21.219005+00:00",
+  "updated": "2026-11-30T17:35:44.807040+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 43,
+      "retrieved": 44,
       "relevant": 6
     },
     {
@@ -27,7 +27,7 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 11,
+      "retrieved": 12,
       "relevant": 0
     },
     {
@@ -39,20 +39,19 @@
     {
       "source": "ROLLER (Ticketing & Attractions)",
       "state": "ok",
-      "retrieved": 19,
+      "retrieved": 18,
       "relevant": 0
     },
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 33,
+      "retrieved": 32,
       "relevant": 0
     },
     {
       "source": "Xsolla Dubai Events",
-      "state": "ok",
-      "retrieved": 187,
-      "relevant": 0
+      "state": "error",
+      "detail": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)"
     },
     {
       "source": "NFL UK & Ireland",
@@ -81,13 +80,13 @@
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 51,
+      "retrieved": 50,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 137,
+      "retrieved": 140,
       "relevant": 0
     },
     {
@@ -99,7 +98,7 @@
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 37,
       "relevant": 0
     },
     {
@@ -175,7 +174,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "external"
     },
@@ -191,7 +190,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-26T15:54:25.567251+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +206,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-14T06:37:12.350183+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +222,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-27T15:42:35.778439+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "external"
     },
@@ -239,7 +238,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-24T16:36:24.787952+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "external"
     },
@@ -255,7 +254,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-25T16:18:58.149158+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "external"
     },
@@ -271,7 +270,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-04T06:48:22.223203+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -287,7 +286,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T10:30:04.421244+00:00",
-      "last_seen": "2026-11-29T14:39:21.219005+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "active",
       "source": "greenhouse"
     },
