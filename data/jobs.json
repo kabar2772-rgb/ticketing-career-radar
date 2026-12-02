@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30T17:35:44.807040+00:00",
+  "updated": "2026-12-02T00:34:54.140535+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 44,
-      "relevant": 6
+      "retrieved": 36,
+      "relevant": 2
     },
     {
       "source": "Michael Page",
@@ -16,7 +16,7 @@
     {
       "source": "UEFA",
       "state": "ok",
-      "retrieved": 2,
+      "retrieved": 1,
       "relevant": 0
     },
     {
@@ -27,7 +27,7 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 12,
+      "retrieved": 10,
       "relevant": 0
     },
     {
@@ -39,7 +39,7 @@
     {
       "source": "ROLLER (Ticketing & Attractions)",
       "state": "ok",
-      "retrieved": 18,
+      "retrieved": 15,
       "relevant": 0
     },
     {
@@ -50,8 +50,9 @@
     },
     {
       "source": "Xsolla Dubai Events",
-      "state": "error",
-      "detail": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)"
+      "state": "ok",
+      "retrieved": 187,
+      "relevant": 0
     },
     {
       "source": "NFL UK & Ireland",
@@ -62,7 +63,7 @@
     {
       "source": "Relevent Football Partners",
       "state": "ok",
-      "retrieved": 8,
+      "retrieved": 7,
       "relevant": 1
     },
     {
@@ -86,19 +87,19 @@
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 140,
+      "retrieved": 141,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 37,
+      "retrieved": 36,
       "relevant": 0
     },
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 37,
+      "retrieved": 36,
       "relevant": 0
     },
     {
@@ -174,87 +175,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "dce9420f4bcf8b9279f3",
-      "company": "Global Sports Jobs",
-      "title": "Head of Live Operations",
-      "url": "https://www.globalsportsjobs.com/jobs/097e1605-d2df-4f33-bdbc-769383291417",
-      "location": "United Kingdom",
-      "description": "Head of Live Operations",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-26T15:54:25.567251+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "c91fe3cdbf52645c41d2",
-      "company": "Global Sports Jobs",
-      "title": "North Riding FA - Head of Operations & Compliance",
-      "url": "https://www.globalsportsjobs.com/jobs/df2cf045-1433-4531-a382-e52319322a55",
-      "location": "United Kingdom",
-      "description": "North Riding FA - Head of Operations & Compliance",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-14T06:37:12.350183+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "89506c1dc83927e62560",
-      "company": "Global Sports Jobs",
-      "title": "Partnerships Operations Lead",
-      "url": "https://www.globalsportsjobs.com/jobs/c86a1c87-9fcb-4968-bfc0-ccd23eb2b6c2",
-      "location": "United Kingdom",
-      "description": "Partnerships Operations Lead",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-27T15:42:35.778439+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "2b3a3423c8eb89c69bf2",
-      "company": "Global Sports Jobs",
-      "title": "Senior Manager - Commercial Strategy & Insights",
-      "url": "https://www.globalsportsjobs.com/jobs/e6d4f624-31c1-438c-9d1d-079c843b8181",
-      "location": "United Kingdom",
-      "description": "Senior Manager - Commercial Strategy & Insights",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-24T16:36:24.787952+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "5c9ddebebcf09abc4f44",
-      "company": "Global Sports Jobs",
-      "title": "Venue Operations Team Lead",
-      "url": "https://www.globalsportsjobs.com/jobs/6c64029d-5379-4e43-a806-22af7b6c9591",
-      "location": "Spain",
-      "description": "Venue Operations Team Lead",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-25T16:18:58.149158+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
+      "last_seen": "2026-12-02T00:34:54.140535+00:00",
       "status": "active",
       "source": "external"
     },
@@ -270,7 +191,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-04T06:48:22.223203+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
+      "last_seen": "2026-12-02T00:34:54.140535+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -286,9 +207,25 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T10:30:04.421244+00:00",
-      "last_seen": "2026-11-30T17:35:44.807040+00:00",
+      "last_seen": "2026-12-02T00:34:54.140535+00:00",
       "status": "active",
       "source": "greenhouse"
+    },
+    {
+      "id": "0a4b454c51652dc4098d",
+      "company": "Global Sports Jobs",
+      "title": "Service Operations Senior Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/078068b3-cc17-42ef-8dfc-25e66ac77cc1",
+      "location": "Canada",
+      "description": "Service Operations Senior Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 39,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-02T00:34:54.140535+00:00",
+      "last_seen": "2026-12-02T00:34:54.140535+00:00",
+      "status": "active",
+      "source": "external"
     },
     {
       "id": "c2206ce10b1d236b8b02",
@@ -515,6 +452,22 @@
       "source": "external"
     },
     {
+      "id": "dce9420f4bcf8b9279f3",
+      "company": "Global Sports Jobs",
+      "title": "Head of Live Operations",
+      "url": "https://www.globalsportsjobs.com/jobs/097e1605-d2df-4f33-bdbc-769383291417",
+      "location": "United Kingdom",
+      "description": "Head of Live Operations",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-26T15:54:25.567251+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "fc88c799bedb02a24f5a",
       "company": "Global Sports Jobs",
       "title": "Leicestershire & Rutland CFA - Head of Commercial and Communications",
@@ -547,6 +500,22 @@
       "source": "external"
     },
     {
+      "id": "c91fe3cdbf52645c41d2",
+      "company": "Global Sports Jobs",
+      "title": "North Riding FA - Head of Operations & Compliance",
+      "url": "https://www.globalsportsjobs.com/jobs/df2cf045-1433-4531-a382-e52319322a55",
+      "location": "United Kingdom",
+      "description": "North Riding FA - Head of Operations & Compliance",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-14T06:37:12.350183+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "eb959fcc5caa1d798d1f",
       "company": "Global Sports Jobs",
       "title": "Partnership Strategy Manager",
@@ -575,6 +544,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-03T06:43:17.390367+00:00",
       "last_seen": "2026-11-09T06:56:51.019881+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "89506c1dc83927e62560",
+      "company": "Global Sports Jobs",
+      "title": "Partnerships Operations Lead",
+      "url": "https://www.globalsportsjobs.com/jobs/c86a1c87-9fcb-4968-bfc0-ccd23eb2b6c2",
+      "location": "United Kingdom",
+      "description": "Partnerships Operations Lead",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-27T15:42:35.778439+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
@@ -623,6 +608,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-05T06:50:17.304351+00:00",
       "last_seen": "2026-11-09T06:56:51.019881+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "2b3a3423c8eb89c69bf2",
+      "company": "Global Sports Jobs",
+      "title": "Senior Manager - Commercial Strategy & Insights",
+      "url": "https://www.globalsportsjobs.com/jobs/e6d4f624-31c1-438c-9d1d-079c843b8181",
+      "location": "United Kingdom",
+      "description": "Senior Manager - Commercial Strategy & Insights",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-24T16:36:24.787952+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
@@ -703,6 +704,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-07T06:33:44.938651+00:00",
       "last_seen": "2026-11-12T06:50:02.066052+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "5c9ddebebcf09abc4f44",
+      "company": "Global Sports Jobs",
+      "title": "Venue Operations Team Lead",
+      "url": "https://www.globalsportsjobs.com/jobs/6c64029d-5379-4e43-a806-22af7b6c9591",
+      "location": "Spain",
+      "description": "Venue Operations Team Lead",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-25T16:18:58.149158+00:00",
+      "last_seen": "2026-11-30T17:35:44.807040+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
