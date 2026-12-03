@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T00:34:54.140535+00:00",
+  "updated": "2026-12-03T05:46:22.399728+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 46,
       "relevant": 2
     },
     {
@@ -39,32 +39,32 @@
     {
       "source": "ROLLER (Ticketing & Attractions)",
       "state": "ok",
-      "retrieved": 15,
+      "retrieved": 14,
       "relevant": 0
     },
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 32,
+      "retrieved": 33,
       "relevant": 0
     },
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 187,
+      "retrieved": 188,
       "relevant": 0
     },
     {
       "source": "NFL UK & Ireland",
       "state": "ok",
-      "retrieved": 3,
+      "retrieved": 2,
       "relevant": 1
     },
     {
       "source": "Relevent Football Partners",
       "state": "ok",
-      "retrieved": 7,
-      "relevant": 1
+      "retrieved": 5,
+      "relevant": 0
     },
     {
       "source": "Jump",
@@ -75,31 +75,31 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 19,
+      "retrieved": 18,
       "relevant": 0
     },
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 50,
+      "retrieved": 51,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 141,
+      "retrieved": 138,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 37,
       "relevant": 0
     },
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 34,
       "relevant": 0
     },
     {
@@ -139,9 +139,8 @@
     },
     {
       "source": "Mackenzie Jones",
-      "state": "ok",
-      "retrieved": 0,
-      "relevant": 0
+      "state": "error",
+      "detail": "HTTPSConnectionPool(host='www.mackenziejones.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of prot"
     },
     {
       "source": "FIFA Careers",
@@ -175,25 +174,25 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-12-02T00:34:54.140535+00:00",
+      "last_seen": "2026-12-03T05:46:22.399728+00:00",
       "status": "active",
       "source": "external"
     },
     {
-      "id": "563fe54cece3494bcf02",
-      "company": "Relevent Football Partners",
-      "title": "Hospitality and Events Manager",
-      "url": "https://jobs.ashbyhq.com/releventfp/0f9660d6-f430-4b7d-a9ba-97f8cbd498f4",
-      "location": "London",
-      "description": "About Relevent Football Partners Relevent is the world’s leading privately owned commercial partner with a dedicated focus on international football. In 2025, UC3, the joint venture between UEFA and European Football Clubs, appointed Relevent as the exclusive sales and marketing organisation for UEFA’s flagship club competitions. It markets and sells media, sponsorship and licensing rights for the UEFA Champions League, UEFA Europa League and UEFA Conference League worldwide. Building on this partnership, UEFA has now also appointed Relevent to market and sell the media, sponsorship and licensing rights for UEFA National Team Football, covering the UEFA European Championship, UEFA Women’s EURO, the UEFA Nations League and the European Qualifiers. It is building a dedicated team to deliver this mandate in close partnership with UEFA, alongside its continuing work on the club competitions. Relevent is now seeking talented people to help build a truly world class business focused on the monetisation of UEFA’s club and national team competitions. Position Summary The Hospitality & Event Operations Manager will support the Relevent Football Partners Events & Hospitality team in delivering world-class commercial partner hospitality, with a primary focus on the UEFA Champions League (UCL) Final and support across the wider UEFA Men's Club Competitions (UMCC) Finals and other partner events. Acting as the key link between UEFA stakeholders, Partners and their agencies, the role manages day-to-day liaison between Partners and the UEFA Hospitality Production team, ensuring Partner Hospitality is delivered to the highest standard. Responsibilities include project management, partner documentation, supplier and agency management, and stakeholder engagement. Reports to: Senior Manager, Hospitality & Events Key Responsibilities Pre Event Project Management - Primary contact for the UEFA Hospitality Production team and commercial Partners on Partner Hospitality at the UCL Final, including the ‘Champions Village’ and other Relevent events. - Lead project documentation (plans, trackers, status and briefing documents) to ensure all deadlines are met. - Manage concise, co-ordinated Partner communications on hospitality orders, operations and experience. - Coordinate and approve Partner Hospitality concepts with UEFA Hospitality, including brand visibility and activation plans. - Maintain Partner-facing documents and platforms, including the Partner Options Catalogue (POC) for ordering hospitality items. - Work with departments to manage Sponsor Hospitality online tools and systems, streamlining processes for Sponsors and agencies. Site Visits - Lead Partner Site Visits, co-creating presentations with UEFA Hospitality Production. - Manage all Partner topics, including 1:1 meetings, agendas and logistics. - Lead post site visit follow ups and actions. Foster collaboration with UC3, UEFA and Relevent Football Partners teams, Partners, agencies and suppliers. - Plan and attend other venue or city visits as required. Onsite Delivery - Oversee Partner Hospitality delivery at the UCL Final, including the Champions Village and UEFA Club, and support delivery at other UMCC Finals. - Primary on-site contact for Partners and agencies from set-up onwards, resolving queries and issues. - Manage clear, efficient communication channels with Partner operational contacts and agencies. - Lead daily Partner meetings and tours to track implementation against agreed timelines and plans. - Monitor and sign off Partner creative concept implementation. - Full involvement in match-day operations, including guest flow, VIP escorting and real-time issue resolution. General - Proactively identify and implement improvements to team processes, workflow and productivity. - Collaborate with the wider events, hospitality and ticketing team, agencies and suppliers to deliver consistent, high-quality partner experiences. - Build strong relationships with UC3, UEFA and Relevent Football Partners Sponsorship and Media teams, acting as the single point of truth for UMCC Finals Partner Hospitality. - Support the wider team across other partner events, including the UEL and UECL Finals, UCL Draw, UEFA Super Cup, season hospitality, partner workshops and Relevent corporate events. Experience required - Extensive experience delivering large-scale Partner hospitality at global live sports events. - UEFA event experience desirable but not essential. - Strong understanding of hospitality delivery requirements and commercial partner contractual rights. - Proven track record in client servicing, operational planning and end-to-end hospitality delivery. - Proven ability to manage budgets, contracts and suppliers. - Familiarity with online ticketing tools and guest management systems. - Skilled at coordinating multiple stakeholders in complex, high-pressure environments. Skills required - Exceptional project management, attention to detail and organisational skills. - Strong relationship-building and stakeholder management skills. - Ability to manage multiple projects in a fast-paced environment. - Excellent written and verbal communication, confident, engaging senior leadership and VIP Partners. - Creative problem-solving and a strong sense of proactivity and ownership. - Proficient in PowerPoint and Excel; familiarity with AI, CRM, guest management and project management tools is a plus. Personal Attributes - A passion for the difference sport makes around the world - The ability to build trusted, long-term relationships - A collaborative, low-ego approach and a willingness to help - High personal standards, with resourcefulness and tenacity - Clear, proactive communicator - A strong sense of ownership and urgency, with high levels of honesty and integrity - Willingness to travel and work occasional evenings/weekends for events. Why Join Us At Relevent, you’ll be part of a passionate, global team committed to shaping the future of football in innovative and impactful ways. We offer a collaborative culture, exciting growth opportunities, and the chance to make a real difference in one of the world’s most beloved sports.",
-      "published": "2026-11-03T14:20:43.070+00:00",
+      "id": "2e49841bbb7e11007a9b",
+      "company": "Global Sports Jobs",
+      "title": "Events Senior Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
+      "location": "Germany",
+      "description": "Events Senior Manager",
+      "published": "",
       "visa": "Not specified — verify",
-      "score": 69,
+      "score": 81,
       "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-04T06:48:22.223203+00:00",
-      "last_seen": "2026-12-02T00:34:54.140535+00:00",
+      "first_seen": "2026-12-03T05:46:22.399728+00:00",
+      "last_seen": "2026-12-03T05:46:22.399728+00:00",
       "status": "active",
-      "source": "ashby"
+      "source": "external"
     },
     {
       "id": "e59fa9cef08981cd5366",
@@ -202,30 +201,14 @@
       "url": "https://job-boards.greenhouse.io/nfluk-ireland/jobs/5378202008",
       "location": "London",
       "description": "The Manager, Hospitality (UK) will play a key role in the planning, delivery, and execution of NFL Premium and VIP Hospitality programs for the NFL's international games and events. This individual will oversee guest experiences, ensuring best-in-class service for NFL partners, clients, and fans while helping deliver exceptional hospitality experiences that reflect the NFL brand. Working closely with internal stakeholders and external partners, the Hospitality Manager will lead and support hospitality initiatives before, during, and after international events throughout the year. The role requires strong organizational, project management, and communication skills, along with the ability to manage multiple priorities in a fast-paced environment. The successful candidate will be proactive, detail-oriented, and solutions-focused, with a passion for creating memorable experiences and a willingness to go above and beyond to deliver outstanding results. This job posting is for a position with one of the NFL’s third-party agency partners that provides services to the NFL. The individual selected for this role will be an employee of that third-party agency and not the NFL. All compensation, benefits, and other terms and conditions of employment are handled by the agency. The assignment to provide services to the NFL will be limited in duration but may be extended for an additional period by agreement between the NFL and the agency. Key Responsibilities: Design and planning of all hospitality areas including suites, shared spaces, and NFL VIP for international games Manage sales and event agencies to deliver a high-end hospitality program Work collaboratively with participating teams in their hospitality delivery Assist in the branding and design for all hospitality and customer facing areas Conduit between contractors and NFL Creative Day-to-day lead for stadium catering; assist in the creation of menus for GA/Hospitality areas May include external events Entertainment programming Cross department guest list management alongside NFL Ticketing and Global Hospitality sales team Working closely with the NFL’s Elite Service, management of internal clients, teams, NFL Executives and team ownership Support in the execution of and delivery of the NFL international games Lead or support in external partner events throughout the year Technical Experience and Role Requirements: Minimum of 5 years’ working within sports and event industry Working within stadiums is highly desired Experience in managing and executing multiple events Outstanding stakeholder management Excellent time management, problem solving and organisational skills Proficiency in MD Office (PPT, Word, Excell etc.) and excellent email management skill required Strong communication, interpersonal, and conflict resolution skills Ability to handle multiple tasks simultaneously and work well under pressure to meet deadlines Proactive mindset and professional manner to align with business objectives, customer expectations and brand values Proficiency in English required, other languages encouraged Awareness of cultural differences and inclusion Willingness and availability to travel to local and international games (primarily Europe) Personal Attributes: A genuine passion for delivering exceptional customer service and experiences Excellent attention to detail Willingness to travel, work long hours and weekends when required Interest in sports recommended Terms / Expected Hours of Work Requires extensive travel to event locations across the UK and Europe. Requires flexibility to work evenings, weekends and holidays, particularly during event and game weeks.",
-      "published": "2026-11-24T16:44:28-05:00",
+      "published": "2026-12-02T11:01:36-05:00",
       "visa": "Not specified — verify",
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T10:30:04.421244+00:00",
-      "last_seen": "2026-12-02T00:34:54.140535+00:00",
+      "last_seen": "2026-12-03T05:46:22.399728+00:00",
       "status": "active",
       "source": "greenhouse"
-    },
-    {
-      "id": "0a4b454c51652dc4098d",
-      "company": "Global Sports Jobs",
-      "title": "Service Operations Senior Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/078068b3-cc17-42ef-8dfc-25e66ac77cc1",
-      "location": "Canada",
-      "description": "Service Operations Senior Manager",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 39,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-02T00:34:54.140535+00:00",
-      "last_seen": "2026-12-02T00:34:54.140535+00:00",
-      "status": "active",
-      "source": "external"
     },
     {
       "id": "c2206ce10b1d236b8b02",
@@ -852,6 +835,22 @@
       "source": "external"
     },
     {
+      "id": "563fe54cece3494bcf02",
+      "company": "Relevent Football Partners",
+      "title": "Hospitality and Events Manager",
+      "url": "https://jobs.ashbyhq.com/releventfp/0f9660d6-f430-4b7d-a9ba-97f8cbd498f4",
+      "location": "London",
+      "description": "About Relevent Football Partners Relevent is the world’s leading privately owned commercial partner with a dedicated focus on international football. In 2025, UC3, the joint venture between UEFA and European Football Clubs, appointed Relevent as the exclusive sales and marketing organisation for UEFA’s flagship club competitions. It markets and sells media, sponsorship and licensing rights for the UEFA Champions League, UEFA Europa League and UEFA Conference League worldwide. Building on this partnership, UEFA has now also appointed Relevent to market and sell the media, sponsorship and licensing rights for UEFA National Team Football, covering the UEFA European Championship, UEFA Women’s EURO, the UEFA Nations League and the European Qualifiers. It is building a dedicated team to deliver this mandate in close partnership with UEFA, alongside its continuing work on the club competitions. Relevent is now seeking talented people to help build a truly world class business focused on the monetisation of UEFA’s club and national team competitions. Position Summary The Hospitality & Event Operations Manager will support the Relevent Football Partners Events & Hospitality team in delivering world-class commercial partner hospitality, with a primary focus on the UEFA Champions League (UCL) Final and support across the wider UEFA Men's Club Competitions (UMCC) Finals and other partner events. Acting as the key link between UEFA stakeholders, Partners and their agencies, the role manages day-to-day liaison between Partners and the UEFA Hospitality Production team, ensuring Partner Hospitality is delivered to the highest standard. Responsibilities include project management, partner documentation, supplier and agency management, and stakeholder engagement. Reports to: Senior Manager, Hospitality & Events Key Responsibilities Pre Event Project Management - Primary contact for the UEFA Hospitality Production team and commercial Partners on Partner Hospitality at the UCL Final, including the ‘Champions Village’ and other Relevent events. - Lead project documentation (plans, trackers, status and briefing documents) to ensure all deadlines are met. - Manage concise, co-ordinated Partner communications on hospitality orders, operations and experience. - Coordinate and approve Partner Hospitality concepts with UEFA Hospitality, including brand visibility and activation plans. - Maintain Partner-facing documents and platforms, including the Partner Options Catalogue (POC) for ordering hospitality items. - Work with departments to manage Sponsor Hospitality online tools and systems, streamlining processes for Sponsors and agencies. Site Visits - Lead Partner Site Visits, co-creating presentations with UEFA Hospitality Production. - Manage all Partner topics, including 1:1 meetings, agendas and logistics. - Lead post site visit follow ups and actions. Foster collaboration with UC3, UEFA and Relevent Football Partners teams, Partners, agencies and suppliers. - Plan and attend other venue or city visits as required. Onsite Delivery - Oversee Partner Hospitality delivery at the UCL Final, including the Champions Village and UEFA Club, and support delivery at other UMCC Finals. - Primary on-site contact for Partners and agencies from set-up onwards, resolving queries and issues. - Manage clear, efficient communication channels with Partner operational contacts and agencies. - Lead daily Partner meetings and tours to track implementation against agreed timelines and plans. - Monitor and sign off Partner creative concept implementation. - Full involvement in match-day operations, including guest flow, VIP escorting and real-time issue resolution. General - Proactively identify and implement improvements to team processes, workflow and productivity. - Collaborate with the wider events, hospitality and ticketing team, agencies and suppliers to deliver consistent, high-quality partner experiences. - Build strong relationships with UC3, UEFA and Relevent Football Partners Sponsorship and Media teams, acting as the single point of truth for UMCC Finals Partner Hospitality. - Support the wider team across other partner events, including the UEL and UECL Finals, UCL Draw, UEFA Super Cup, season hospitality, partner workshops and Relevent corporate events. Experience required - Extensive experience delivering large-scale Partner hospitality at global live sports events. - UEFA event experience desirable but not essential. - Strong understanding of hospitality delivery requirements and commercial partner contractual rights. - Proven track record in client servicing, operational planning and end-to-end hospitality delivery. - Proven ability to manage budgets, contracts and suppliers. - Familiarity with online ticketing tools and guest management systems. - Skilled at coordinating multiple stakeholders in complex, high-pressure environments. Skills required - Exceptional project management, attention to detail and organisational skills. - Strong relationship-building and stakeholder management skills. - Ability to manage multiple projects in a fast-paced environment. - Excellent written and verbal communication, confident, engaging senior leadership and VIP Partners. - Creative problem-solving and a strong sense of proactivity and ownership. - Proficient in PowerPoint and Excel; familiarity with AI, CRM, guest management and project management tools is a plus. Personal Attributes - A passion for the difference sport makes around the world - The ability to build trusted, long-term relationships - A collaborative, low-ego approach and a willingness to help - High personal standards, with resourcefulness and tenacity - Clear, proactive communicator - A strong sense of ownership and urgency, with high levels of honesty and integrity - Willingness to travel and work occasional evenings/weekends for events. Why Join Us At Relevent, you’ll be part of a passionate, global team committed to shaping the future of football in innovative and impactful ways. We offer a collaborative culture, exciting growth opportunities, and the chance to make a real difference in one of the world’s most beloved sports.",
+      "published": "2026-11-03T14:20:43.070+00:00",
+      "visa": "Not specified — verify",
+      "score": 69,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-04T06:48:22.223203+00:00",
+      "last_seen": "2026-12-02T00:34:54.140535+00:00",
+      "status": "not found in latest source",
+      "source": "ashby"
+    },
+    {
       "id": "f2fa168427deb7a97b84",
       "company": "Global Sports Jobs",
       "title": "Senior Commercial Manager, Kayo",
@@ -912,6 +911,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T11:08:08.128015+00:00",
       "last_seen": "2026-10-21T06:18:16.959645+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "0a4b454c51652dc4098d",
+      "company": "Global Sports Jobs",
+      "title": "Service Operations Senior Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/078068b3-cc17-42ef-8dfc-25e66ac77cc1",
+      "location": "Canada",
+      "description": "Service Operations Senior Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 39,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-02T00:34:54.140535+00:00",
+      "last_seen": "2026-12-02T00:34:54.140535+00:00",
       "status": "not found in latest source",
       "source": "external"
     }
