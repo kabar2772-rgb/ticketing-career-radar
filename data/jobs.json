@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T05:46:22.399728+00:00",
+  "updated": "2026-12-04T06:28:15.621335+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 46,
-      "relevant": 2
+      "retrieved": 47,
+      "relevant": 1
     },
     {
       "source": "Michael Page",
@@ -27,7 +27,7 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 10,
+      "retrieved": 8,
       "relevant": 0
     },
     {
@@ -51,14 +51,14 @@
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 188,
+      "retrieved": 186,
       "relevant": 0
     },
     {
       "source": "NFL UK & Ireland",
       "state": "ok",
-      "retrieved": 2,
-      "relevant": 1
+      "retrieved": 1,
+      "relevant": 0
     },
     {
       "source": "Relevent Football Partners",
@@ -75,25 +75,25 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 18,
+      "retrieved": 17,
       "relevant": 0
     },
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 51,
+      "retrieved": 52,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 138,
+      "retrieved": 126,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 37,
+      "retrieved": 36,
       "relevant": 0
     },
     {
@@ -104,8 +104,9 @@
     },
     {
       "source": "Robert Walters",
-      "state": "error",
-      "detail": "403 Client Error: Forbidden for url: https://www.robertwalters.ae/"
+      "state": "ok",
+      "retrieved": 0,
+      "relevant": 0
     },
     {
       "source": "Hays Middle East",
@@ -139,8 +140,9 @@
     },
     {
       "source": "Mackenzie Jones",
-      "state": "error",
-      "detail": "HTTPSConnectionPool(host='www.mackenziejones.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of prot"
+      "state": "ok",
+      "retrieved": 0,
+      "relevant": 0
     },
     {
       "source": "FIFA Careers",
@@ -174,41 +176,9 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-12-03T05:46:22.399728+00:00",
+      "last_seen": "2026-12-04T06:28:15.621335+00:00",
       "status": "active",
       "source": "external"
-    },
-    {
-      "id": "2e49841bbb7e11007a9b",
-      "company": "Global Sports Jobs",
-      "title": "Events Senior Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
-      "location": "Germany",
-      "description": "Events Senior Manager",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-03T05:46:22.399728+00:00",
-      "last_seen": "2026-12-03T05:46:22.399728+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "e59fa9cef08981cd5366",
-      "company": "NFL UK & Ireland",
-      "title": "Manager, Hospitality (UK-External Agency Position)",
-      "url": "https://job-boards.greenhouse.io/nfluk-ireland/jobs/5378202008",
-      "location": "London",
-      "description": "The Manager, Hospitality (UK) will play a key role in the planning, delivery, and execution of NFL Premium and VIP Hospitality programs for the NFL's international games and events. This individual will oversee guest experiences, ensuring best-in-class service for NFL partners, clients, and fans while helping deliver exceptional hospitality experiences that reflect the NFL brand. Working closely with internal stakeholders and external partners, the Hospitality Manager will lead and support hospitality initiatives before, during, and after international events throughout the year. The role requires strong organizational, project management, and communication skills, along with the ability to manage multiple priorities in a fast-paced environment. The successful candidate will be proactive, detail-oriented, and solutions-focused, with a passion for creating memorable experiences and a willingness to go above and beyond to deliver outstanding results. This job posting is for a position with one of the NFL’s third-party agency partners that provides services to the NFL. The individual selected for this role will be an employee of that third-party agency and not the NFL. All compensation, benefits, and other terms and conditions of employment are handled by the agency. The assignment to provide services to the NFL will be limited in duration but may be extended for an additional period by agreement between the NFL and the agency. Key Responsibilities: Design and planning of all hospitality areas including suites, shared spaces, and NFL VIP for international games Manage sales and event agencies to deliver a high-end hospitality program Work collaboratively with participating teams in their hospitality delivery Assist in the branding and design for all hospitality and customer facing areas Conduit between contractors and NFL Creative Day-to-day lead for stadium catering; assist in the creation of menus for GA/Hospitality areas May include external events Entertainment programming Cross department guest list management alongside NFL Ticketing and Global Hospitality sales team Working closely with the NFL’s Elite Service, management of internal clients, teams, NFL Executives and team ownership Support in the execution of and delivery of the NFL international games Lead or support in external partner events throughout the year Technical Experience and Role Requirements: Minimum of 5 years’ working within sports and event industry Working within stadiums is highly desired Experience in managing and executing multiple events Outstanding stakeholder management Excellent time management, problem solving and organisational skills Proficiency in MD Office (PPT, Word, Excell etc.) and excellent email management skill required Strong communication, interpersonal, and conflict resolution skills Ability to handle multiple tasks simultaneously and work well under pressure to meet deadlines Proactive mindset and professional manner to align with business objectives, customer expectations and brand values Proficiency in English required, other languages encouraged Awareness of cultural differences and inclusion Willingness and availability to travel to local and international games (primarily Europe) Personal Attributes: A genuine passion for delivering exceptional customer service and experiences Excellent attention to detail Willingness to travel, work long hours and weekends when required Interest in sports recommended Terms / Expected Hours of Work Requires extensive travel to event locations across the UK and Europe. Requires flexibility to work evenings, weekends and holidays, particularly during event and game weeks.",
-      "published": "2026-12-02T11:01:36-05:00",
-      "visa": "Not specified — verify",
-      "score": 69,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-10-18T10:30:04.421244+00:00",
-      "last_seen": "2026-12-03T05:46:22.399728+00:00",
-      "status": "active",
-      "source": "greenhouse"
     },
     {
       "id": "c2206ce10b1d236b8b02",
@@ -431,6 +401,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T11:08:08.128015+00:00",
       "last_seen": "2026-10-19T06:19:23.136139+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "2e49841bbb7e11007a9b",
+      "company": "Global Sports Jobs",
+      "title": "Events Senior Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
+      "location": "Germany",
+      "description": "Events Senior Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-03T05:46:22.399728+00:00",
+      "last_seen": "2026-12-03T05:46:22.399728+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
@@ -849,6 +835,22 @@
       "last_seen": "2026-12-02T00:34:54.140535+00:00",
       "status": "not found in latest source",
       "source": "ashby"
+    },
+    {
+      "id": "e59fa9cef08981cd5366",
+      "company": "NFL UK & Ireland",
+      "title": "Manager, Hospitality (UK-External Agency Position)",
+      "url": "https://job-boards.greenhouse.io/nfluk-ireland/jobs/5378202008",
+      "location": "London",
+      "description": "The Manager, Hospitality (UK) will play a key role in the planning, delivery, and execution of NFL Premium and VIP Hospitality programs for the NFL's international games and events. This individual will oversee guest experiences, ensuring best-in-class service for NFL partners, clients, and fans while helping deliver exceptional hospitality experiences that reflect the NFL brand. Working closely with internal stakeholders and external partners, the Hospitality Manager will lead and support hospitality initiatives before, during, and after international events throughout the year. The role requires strong organizational, project management, and communication skills, along with the ability to manage multiple priorities in a fast-paced environment. The successful candidate will be proactive, detail-oriented, and solutions-focused, with a passion for creating memorable experiences and a willingness to go above and beyond to deliver outstanding results. This job posting is for a position with one of the NFL’s third-party agency partners that provides services to the NFL. The individual selected for this role will be an employee of that third-party agency and not the NFL. All compensation, benefits, and other terms and conditions of employment are handled by the agency. The assignment to provide services to the NFL will be limited in duration but may be extended for an additional period by agreement between the NFL and the agency. Key Responsibilities: Design and planning of all hospitality areas including suites, shared spaces, and NFL VIP for international games Manage sales and event agencies to deliver a high-end hospitality program Work collaboratively with participating teams in their hospitality delivery Assist in the branding and design for all hospitality and customer facing areas Conduit between contractors and NFL Creative Day-to-day lead for stadium catering; assist in the creation of menus for GA/Hospitality areas May include external events Entertainment programming Cross department guest list management alongside NFL Ticketing and Global Hospitality sales team Working closely with the NFL’s Elite Service, management of internal clients, teams, NFL Executives and team ownership Support in the execution of and delivery of the NFL international games Lead or support in external partner events throughout the year Technical Experience and Role Requirements: Minimum of 5 years’ working within sports and event industry Working within stadiums is highly desired Experience in managing and executing multiple events Outstanding stakeholder management Excellent time management, problem solving and organisational skills Proficiency in MD Office (PPT, Word, Excell etc.) and excellent email management skill required Strong communication, interpersonal, and conflict resolution skills Ability to handle multiple tasks simultaneously and work well under pressure to meet deadlines Proactive mindset and professional manner to align with business objectives, customer expectations and brand values Proficiency in English required, other languages encouraged Awareness of cultural differences and inclusion Willingness and availability to travel to local and international games (primarily Europe) Personal Attributes: A genuine passion for delivering exceptional customer service and experiences Excellent attention to detail Willingness to travel, work long hours and weekends when required Interest in sports recommended Terms / Expected Hours of Work Requires extensive travel to event locations across the UK and Europe. Requires flexibility to work evenings, weekends and holidays, particularly during event and game weeks.",
+      "published": "2026-12-02T11:01:36-05:00",
+      "visa": "Not specified — verify",
+      "score": 69,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-10-18T10:30:04.421244+00:00",
+      "last_seen": "2026-12-03T05:46:22.399728+00:00",
+      "status": "not found in latest source",
+      "source": "greenhouse"
     },
     {
       "id": "f2fa168427deb7a97b84",
