@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T06:28:15.621335+00:00",
+  "updated": "2026-12-05T14:48:29.948713+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 47,
-      "relevant": 1
+      "retrieved": 45,
+      "relevant": 2
     },
     {
       "source": "Michael Page",
@@ -33,25 +33,25 @@
     {
       "source": "vivenu (Ticketing Technology)",
       "state": "ok",
-      "retrieved": 32,
+      "retrieved": 30,
       "relevant": 0
     },
     {
       "source": "ROLLER (Ticketing & Attractions)",
       "state": "ok",
-      "retrieved": 14,
+      "retrieved": 15,
       "relevant": 0
     },
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 33,
+      "retrieved": 32,
       "relevant": 0
     },
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 186,
+      "retrieved": 185,
       "relevant": 0
     },
     {
@@ -63,7 +63,7 @@
     {
       "source": "Relevent Football Partners",
       "state": "ok",
-      "retrieved": 5,
+      "retrieved": 7,
       "relevant": 0
     },
     {
@@ -75,31 +75,31 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 17,
+      "retrieved": 16,
       "relevant": 0
     },
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 52,
+      "retrieved": 53,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 126,
+      "retrieved": 122,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 38,
       "relevant": 0
     },
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 34,
+      "retrieved": 36,
       "relevant": 0
     },
     {
@@ -176,7 +176,23 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-12-04T06:28:15.621335+00:00",
+      "last_seen": "2026-12-05T14:48:29.948713+00:00",
+      "status": "active",
+      "source": "external"
+    },
+    {
+      "id": "2e49841bbb7e11007a9b",
+      "company": "Global Sports Jobs",
+      "title": "Events Senior Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
+      "location": "Germany",
+      "description": "Events Senior Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-03T05:46:22.399728+00:00",
+      "last_seen": "2026-12-05T14:48:29.948713+00:00",
       "status": "active",
       "source": "external"
     },
@@ -401,22 +417,6 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T11:08:08.128015+00:00",
       "last_seen": "2026-10-19T06:19:23.136139+00:00",
-      "status": "not found in latest source",
-      "source": "external"
-    },
-    {
-      "id": "2e49841bbb7e11007a9b",
-      "company": "Global Sports Jobs",
-      "title": "Events Senior Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
-      "location": "Germany",
-      "description": "Events Senior Manager",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-03T05:46:22.399728+00:00",
-      "last_seen": "2026-12-03T05:46:22.399728+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
