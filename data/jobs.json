@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T14:48:29.948713+00:00",
+  "updated": "2026-12-06T14:46:51.848453+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 45,
+      "retrieved": 43,
       "relevant": 2
     },
     {
@@ -15,9 +15,8 @@
     },
     {
       "source": "UEFA",
-      "state": "ok",
-      "retrieved": 1,
-      "relevant": 0
+      "state": "error",
+      "detail": "UEFA jobs links not found in official page"
     },
     {
       "source": "Formula E",
@@ -99,7 +98,7 @@
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 35,
       "relevant": 0
     },
     {
@@ -176,7 +175,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-12-05T14:48:29.948713+00:00",
+      "last_seen": "2026-12-06T14:46:51.848453+00:00",
       "status": "active",
       "source": "external"
     },
@@ -192,7 +191,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-03T05:46:22.399728+00:00",
-      "last_seen": "2026-12-05T14:48:29.948713+00:00",
+      "last_seen": "2026-12-06T14:46:51.848453+00:00",
       "status": "active",
       "source": "external"
     },
