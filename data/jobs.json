@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T14:46:51.848453+00:00",
+  "updated": "2026-12-07T17:42:32.023898+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 43,
+      "retrieved": 41,
       "relevant": 2
     },
     {
@@ -26,7 +26,7 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 8,
+      "retrieved": 9,
       "relevant": 0
     },
     {
@@ -50,7 +50,7 @@
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 185,
+      "retrieved": 182,
       "relevant": 0
     },
     {
@@ -74,7 +74,7 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 16,
+      "retrieved": 17,
       "relevant": 0
     },
     {
@@ -86,19 +86,19 @@
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 122,
+      "retrieved": 123,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 38,
+      "retrieved": 37,
       "relevant": 0
     },
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 35,
+      "retrieved": 34,
       "relevant": 0
     },
     {
@@ -175,7 +175,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-12-06T14:46:51.848453+00:00",
+      "last_seen": "2026-12-07T17:42:32.023898+00:00",
       "status": "active",
       "source": "external"
     },
@@ -191,7 +191,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-03T05:46:22.399728+00:00",
-      "last_seen": "2026-12-06T14:46:51.848453+00:00",
+      "last_seen": "2026-12-07T17:42:32.023898+00:00",
       "status": "active",
       "source": "external"
     },
