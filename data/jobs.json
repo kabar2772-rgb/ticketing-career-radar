@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T17:42:32.023898+00:00",
+  "updated": "2026-12-08T17:18:57.642785+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 41,
+      "retrieved": 38,
       "relevant": 2
     },
     {
@@ -32,7 +32,7 @@
     {
       "source": "vivenu (Ticketing Technology)",
       "state": "ok",
-      "retrieved": 30,
+      "retrieved": 29,
       "relevant": 0
     },
     {
@@ -62,7 +62,7 @@
     {
       "source": "Relevent Football Partners",
       "state": "ok",
-      "retrieved": 7,
+      "retrieved": 6,
       "relevant": 0
     },
     {
@@ -80,13 +80,13 @@
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 53,
+      "retrieved": 52,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 123,
+      "retrieved": 125,
       "relevant": 0
     },
     {
@@ -98,7 +98,7 @@
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 34,
+      "retrieved": 33,
       "relevant": 0
     },
     {
@@ -164,34 +164,34 @@
   ],
   "jobs": [
     {
-      "id": "d543bed253f8ea1fe802",
+      "id": "c23353e8f021abeff4bb",
       "company": "Global Sports Jobs",
-      "title": "Director, Hospitality & Events",
-      "url": "https://www.globalsportsjobs.com/jobs/853d3dcb-d5dc-4533-a23d-336858f8cdea",
-      "location": "United Kingdom",
-      "description": "Director, Hospitality & Events",
+      "title": "Accreditation Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/91c7e017-aea4-491c-975b-61c03b09b1be",
+      "location": "Switzerland",
+      "description": "Accreditation Manager",
       "published": "",
       "visa": "Not specified — verify",
       "score": 81,
       "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-11-28T14:38:59.599896+00:00",
-      "last_seen": "2026-12-07T17:42:32.023898+00:00",
+      "first_seen": "2026-12-08T17:18:57.642785+00:00",
+      "last_seen": "2026-12-08T17:18:57.642785+00:00",
       "status": "active",
       "source": "external"
     },
     {
-      "id": "2e49841bbb7e11007a9b",
+      "id": "fdfa8a2c626fc9d2ea2a",
       "company": "Global Sports Jobs",
-      "title": "Events Senior Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
-      "location": "Germany",
-      "description": "Events Senior Manager",
+      "title": "Global Partnership Development Director",
+      "url": "https://www.globalsportsjobs.com/jobs/c1c2a560-662a-4e15-b06d-d77ba90fdd24",
+      "location": "United Kingdom",
+      "description": "Global Partnership Development Director",
       "published": "",
       "visa": "Not specified — verify",
       "score": 81,
       "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-03T05:46:22.399728+00:00",
-      "last_seen": "2026-12-07T17:42:32.023898+00:00",
+      "first_seen": "2026-12-08T17:18:57.642785+00:00",
+      "last_seen": "2026-12-08T17:18:57.642785+00:00",
       "status": "active",
       "source": "external"
     },
@@ -404,6 +404,22 @@
       "source": "external"
     },
     {
+      "id": "d543bed253f8ea1fe802",
+      "company": "Global Sports Jobs",
+      "title": "Director, Hospitality & Events",
+      "url": "https://www.globalsportsjobs.com/jobs/853d3dcb-d5dc-4533-a23d-336858f8cdea",
+      "location": "United Kingdom",
+      "description": "Director, Hospitality & Events",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-11-28T14:38:59.599896+00:00",
+      "last_seen": "2026-12-07T17:42:32.023898+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "5bcbfca45691cb7fbdd0",
       "company": "Global Sports Jobs",
       "title": "EURO Ceremonies Manager",
@@ -416,6 +432,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T11:08:08.128015+00:00",
       "last_seen": "2026-10-19T06:19:23.136139+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "2e49841bbb7e11007a9b",
+      "company": "Global Sports Jobs",
+      "title": "Events Senior Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/5f0a42ab-342f-45ca-8735-07d930cdd536",
+      "location": "Germany",
+      "description": "Events Senior Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-03T05:46:22.399728+00:00",
+      "last_seen": "2026-12-07T17:42:32.023898+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
