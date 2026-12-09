@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-08T17:18:57.642785+00:00",
+  "updated": "2026-12-09T19:31:35.797749+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 38,
-      "relevant": 2
+      "retrieved": 39,
+      "relevant": 1
     },
     {
       "source": "Michael Page",
@@ -44,13 +44,13 @@
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 32,
+      "retrieved": 29,
       "relevant": 0
     },
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 182,
+      "retrieved": 179,
       "relevant": 0
     },
     {
@@ -74,25 +74,25 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 17,
+      "retrieved": 18,
       "relevant": 0
     },
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 52,
+      "retrieved": 48,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 125,
+      "retrieved": 126,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 37,
+      "retrieved": 46,
       "relevant": 0
     },
     {
@@ -164,22 +164,6 @@
   ],
   "jobs": [
     {
-      "id": "c23353e8f021abeff4bb",
-      "company": "Global Sports Jobs",
-      "title": "Accreditation Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/91c7e017-aea4-491c-975b-61c03b09b1be",
-      "location": "Switzerland",
-      "description": "Accreditation Manager",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-08T17:18:57.642785+00:00",
-      "last_seen": "2026-12-08T17:18:57.642785+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
       "id": "fdfa8a2c626fc9d2ea2a",
       "company": "Global Sports Jobs",
       "title": "Global Partnership Development Director",
@@ -191,7 +175,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-08T17:18:57.642785+00:00",
-      "last_seen": "2026-12-08T17:18:57.642785+00:00",
+      "last_seen": "2026-12-09T19:31:35.797749+00:00",
       "status": "active",
       "source": "external"
     },
@@ -352,6 +336,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T11:08:08.128015+00:00",
       "last_seen": "2026-10-21T06:18:16.959645+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "c23353e8f021abeff4bb",
+      "company": "Global Sports Jobs",
+      "title": "Accreditation Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/91c7e017-aea4-491c-975b-61c03b09b1be",
+      "location": "Switzerland",
+      "description": "Accreditation Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-08T17:18:57.642785+00:00",
+      "last_seen": "2026-12-08T17:18:57.642785+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
