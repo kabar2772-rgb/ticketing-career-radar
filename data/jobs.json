@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T19:31:35.797749+00:00",
+  "updated": "2026-12-10T21:31:04.408464+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 39,
-      "relevant": 1
+      "retrieved": 45,
+      "relevant": 2
     },
     {
       "source": "Michael Page",
@@ -26,13 +26,13 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 9,
-      "relevant": 0
+      "retrieved": 14,
+      "relevant": 1
     },
     {
       "source": "vivenu (Ticketing Technology)",
       "state": "ok",
-      "retrieved": 29,
+      "retrieved": 30,
       "relevant": 0
     },
     {
@@ -44,13 +44,13 @@
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 29,
+      "retrieved": 28,
       "relevant": 0
     },
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 179,
+      "retrieved": 181,
       "relevant": 0
     },
     {
@@ -74,38 +74,37 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 18,
+      "retrieved": 20,
       "relevant": 0
     },
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 48,
+      "retrieved": 49,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 126,
+      "retrieved": 130,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 46,
+      "retrieved": 47,
       "relevant": 0
     },
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 33,
+      "retrieved": 34,
       "relevant": 0
     },
     {
       "source": "Robert Walters",
-      "state": "ok",
-      "retrieved": 0,
-      "relevant": 0
+      "state": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.robertwalters.ae/"
     },
     {
       "source": "Hays Middle East",
@@ -175,9 +174,41 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-08T17:18:57.642785+00:00",
-      "last_seen": "2026-12-09T19:31:35.797749+00:00",
+      "last_seen": "2026-12-10T21:31:04.408464+00:00",
       "status": "active",
       "source": "external"
+    },
+    {
+      "id": "fef547b0edfe0b9e5c7b",
+      "company": "Global Sports Jobs",
+      "title": "Senior People Operations & Payroll Manager (Maternity Cover)",
+      "url": "https://www.globalsportsjobs.com/jobs/0d12ec91-d889-4d92-bdc7-ccb990378ad8",
+      "location": "United Kingdom",
+      "description": "Senior People Operations & Payroll Manager (Maternity Cover)",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-10T21:31:04.408464+00:00",
+      "last_seen": "2026-12-10T21:31:04.408464+00:00",
+      "status": "active",
+      "source": "external"
+    },
+    {
+      "id": "13897da56bfb781d4f95",
+      "company": "Hawk-Eye Innovations (Sony Sports)",
+      "title": "Senior Commercial Finance Analyst",
+      "url": "https://jobs.ashbyhq.com/hawkeyeinnovations/ebfc9ab7-6b6d-4346-8623-445ba81f0eb8",
+      "location": "Hungary, Budapest",
+      "description": "Senior Finance Analyst Location: Hybrid; you’ll spend 3 days per week at our office in Budapest, as well as working from home. Contract: Full Time, Permanent Start Date: ASAP Role Summary >> Hawk-Eye https://www.hawkeyeinnovations.com/ have transformed the use of technology in sport, redefining the way sport is officiated and broadcast. With industry-leading products, such as VAR, Goal Line Technology and Smart Production, Hawk-Eye continues to set the benchmark in sport, changing the game for the better. About Hawk-Eye Finance: Hawk-Eye Finance comprises two teams: Commercial Finance and Accounting. The Accounting team is responsible for all accounting transactions, processes, reporting, and policies governance, including actuals analysis and reporting insights. Commercial Finance is like FP&A, and focuses on forward-looking planning and analysis, including forecasting, budgeting, deal analysis, and general business partnering. About the role: Hawk-Eye is seeking a Senior Commercial Finance Analyst to support three key sport business units. These departments are operationally complex and comprise more than 50% of the group’s activity. Reporting to the Senior Commercial Finance Manager, you will own the day-to-day finance activities across three business units, and partner with operational teams at the Sport Director and P&L lead level. The Senior Finance Manager holds the senior relationships with the Managing Directors, giving you space to build credibility and grow into a broader partnering role over time. The role includes exposure to and interaction with Hawk-Eye’s Finance Director and Hawk-Eye and Sony Sports leadership. A central part of this role is driving standardisation and efficiency across business lines — building consistent, well-documented processes that create scale and resilience. Responsibilities include: Day-to-day ownership: - Own the monthly forecast mechanics and management reporting cycle. Support the month end close process, ensuring an accurate and efficient close cycle. Deliver variance analysis and commentary against budget/forecast. - Support annual budgeting and long-range planning, including collecting and consolidating inputs, conducting analysis, providing insights, and writing commentary. - Respond to ad-hoc analysis and data requests. Business partnering (developing over time): - Partner with Sport Directors' teams and P&L owner-level stakeholders to provide financial insight to support operational decision making. - Analyse business performance, identify risks and opportunities, and provide actionable recommendations to reduce costs and grow the business. - Build trusted relationships with colleagues across sports departments, finance teams, procurement, logistics, and others. Standardisation & efficiency (core deliverable): - Build and document consistent close, forecast, and reporting processes across sport business units. - Identify opportunities to harmonise approaches and create scale. - Contribute to wider commercial finance efficiency initiatives, including automation, AI adoption, and data standardisation. About You - You have around five years’ experience in finance, ideally in FP&A, business controlling, or commercial finance. CIMA qualified or part-qualified preferred; ACCA or equivalent considered. - You’re commercially minded, with sound judgement and the technical depth to build and challenge complex models. - You manage yourself and your priorities well, delivering accurate work to deadline without close supervision. - You communicate financial concepts clearly and with structure, in writing and in person. - You’re collaborative and build trust quickly with stakeholders across the business. - You want to learn and grow within a finance organisation, and to help a growing team raise the bar on process and scale. - You’re experienced in, or curious about, modern finance platforms and AI tools such as Abacum and Claude, and you look for ways to automate. You've got solid skills in: - Financial modelling, analysis, and problem-solving. - Forecasting, budgeting, and management reporting. - Finance and accounting concepts including month-end close. - Spreadsheets. Ideal but not required: SQL, Abacum (or similar), AI tools. - Fluency in English. At Hawk-Eye Innovations, we appreciate and value the importance of potential and growth. If you do not hit all of the criteria above but believe that there are certain areas you excel in and that you possess the passion and desire to develop the other attributes, then we encourage you to apply.",
+      "published": "2026-12-10T16:46:37.491+00:00",
+      "visa": "Not specified — verify",
+      "score": 69,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-10T21:31:04.408464+00:00",
+      "last_seen": "2026-12-10T21:31:04.408464+00:00",
+      "status": "active",
+      "source": "ashby"
     },
     {
       "id": "c2206ce10b1d236b8b02",
