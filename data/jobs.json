@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T21:31:04.408464+00:00",
+  "updated": "2026-12-11T22:32:56.359663+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 45,
-      "relevant": 2
+      "retrieved": 44,
+      "relevant": 1
     },
     {
       "source": "Michael Page",
@@ -26,7 +26,7 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 14,
+      "retrieved": 13,
       "relevant": 1
     },
     {
@@ -38,13 +38,13 @@
     {
       "source": "ROLLER (Ticketing & Attractions)",
       "state": "ok",
-      "retrieved": 15,
+      "retrieved": 14,
       "relevant": 0
     },
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 28,
+      "retrieved": 29,
       "relevant": 0
     },
     {
@@ -80,19 +80,19 @@
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 49,
+      "retrieved": 48,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 130,
+      "retrieved": 132,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 47,
+      "retrieved": 45,
       "relevant": 0
     },
     {
@@ -163,22 +163,6 @@
   ],
   "jobs": [
     {
-      "id": "fdfa8a2c626fc9d2ea2a",
-      "company": "Global Sports Jobs",
-      "title": "Global Partnership Development Director",
-      "url": "https://www.globalsportsjobs.com/jobs/c1c2a560-662a-4e15-b06d-d77ba90fdd24",
-      "location": "United Kingdom",
-      "description": "Global Partnership Development Director",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-08T17:18:57.642785+00:00",
-      "last_seen": "2026-12-10T21:31:04.408464+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
       "id": "fef547b0edfe0b9e5c7b",
       "company": "Global Sports Jobs",
       "title": "Senior People Operations & Payroll Manager (Maternity Cover)",
@@ -190,7 +174,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-10T21:31:04.408464+00:00",
+      "last_seen": "2026-12-11T22:32:56.359663+00:00",
       "status": "active",
       "source": "external"
     },
@@ -206,7 +190,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-10T21:31:04.408464+00:00",
+      "last_seen": "2026-12-11T22:32:56.359663+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -479,6 +463,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-03T05:46:22.399728+00:00",
       "last_seen": "2026-12-07T17:42:32.023898+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "fdfa8a2c626fc9d2ea2a",
+      "company": "Global Sports Jobs",
+      "title": "Global Partnership Development Director",
+      "url": "https://www.globalsportsjobs.com/jobs/c1c2a560-662a-4e15-b06d-d77ba90fdd24",
+      "location": "United Kingdom",
+      "description": "Global Partnership Development Director",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-08T17:18:57.642785+00:00",
+      "last_seen": "2026-12-10T21:31:04.408464+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
