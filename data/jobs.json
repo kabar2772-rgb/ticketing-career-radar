@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-12T21:09:48.460419+00:00",
+  "updated": "2026-12-13T20:30:21.521779+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 46,
+      "retrieved": 47,
       "relevant": 0
     },
     {
@@ -174,7 +174,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-12T21:09:48.460419+00:00",
+      "last_seen": "2026-12-13T20:30:21.521779+00:00",
       "status": "active",
       "source": "ashby"
     },
