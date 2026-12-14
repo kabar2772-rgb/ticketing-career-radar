@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T20:30:21.521779+00:00",
+  "updated": "2026-12-14T23:41:59.285659+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 47,
-      "relevant": 0
+      "retrieved": 44,
+      "relevant": 1
     },
     {
       "source": "Michael Page",
@@ -15,8 +15,9 @@
     },
     {
       "source": "UEFA",
-      "state": "error",
-      "detail": "UEFA jobs links not found in official page"
+      "state": "ok",
+      "retrieved": 1,
+      "relevant": 0
     },
     {
       "source": "Formula E",
@@ -26,13 +27,13 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 13,
+      "retrieved": 14,
       "relevant": 1
     },
     {
       "source": "vivenu (Ticketing Technology)",
       "state": "ok",
-      "retrieved": 30,
+      "retrieved": 29,
       "relevant": 0
     },
     {
@@ -44,19 +45,19 @@
     {
       "source": "BDA Sports Partnerships",
       "state": "ok",
-      "retrieved": 29,
+      "retrieved": 31,
       "relevant": 0
     },
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 181,
+      "retrieved": 180,
       "relevant": 0
     },
     {
       "source": "NFL UK & Ireland",
       "state": "ok",
-      "retrieved": 1,
+      "retrieved": 0,
       "relevant": 0
     },
     {
@@ -80,7 +81,7 @@
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 51,
+      "retrieved": 53,
       "relevant": 0
     },
     {
@@ -92,7 +93,7 @@
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 44,
+      "retrieved": 40,
       "relevant": 0
     },
     {
@@ -163,6 +164,22 @@
   ],
   "jobs": [
     {
+      "id": "5df930c832b737f49ce3",
+      "company": "Global Sports Jobs",
+      "title": "Experience & Operations Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/2278fb11-b8e4-4c61-ab45-ff041a68815f",
+      "location": "United Kingdom",
+      "description": "Experience & Operations Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-14T23:41:59.285659+00:00",
+      "last_seen": "2026-12-14T23:41:59.285659+00:00",
+      "status": "active",
+      "source": "external"
+    },
+    {
       "id": "13897da56bfb781d4f95",
       "company": "Hawk-Eye Innovations (Sony Sports)",
       "title": "Senior Commercial Finance Analyst",
@@ -174,7 +191,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-13T20:30:21.521779+00:00",
+      "last_seen": "2026-12-14T23:41:59.285659+00:00",
       "status": "active",
       "source": "ashby"
     },
