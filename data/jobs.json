@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T01:40:21.634696+00:00",
+  "updated": "2026-12-16T16:23:50.003487+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 42,
-      "relevant": 3
+      "retrieved": 43,
+      "relevant": 4
     },
     {
       "source": "Michael Page",
@@ -33,7 +33,7 @@
     {
       "source": "vivenu (Ticketing Technology)",
       "state": "ok",
-      "retrieved": 29,
+      "retrieved": 28,
       "relevant": 0
     },
     {
@@ -51,7 +51,7 @@
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 180,
+      "retrieved": 182,
       "relevant": 0
     },
     {
@@ -99,7 +99,7 @@
     {
       "source": "Monumental Sports & Entertainment",
       "state": "ok",
-      "retrieved": 35,
+      "retrieved": 36,
       "relevant": 0
     },
     {
@@ -175,7 +175,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-16T01:40:21.634696+00:00",
-      "last_seen": "2026-12-16T01:40:21.634696+00:00",
+      "last_seen": "2026-12-16T16:23:50.003487+00:00",
       "status": "active",
       "source": "external"
     },
@@ -191,7 +191,23 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-16T01:40:21.634696+00:00",
-      "last_seen": "2026-12-16T01:40:21.634696+00:00",
+      "last_seen": "2026-12-16T16:23:50.003487+00:00",
+      "status": "active",
+      "source": "external"
+    },
+    {
+      "id": "cfde70513745e88a45a2",
+      "company": "Global Sports Jobs",
+      "title": "Race Stadium Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/ffc9272b-7126-4209-b44e-0c80121f03b8",
+      "location": "United Kingdom",
+      "description": "Race Stadium Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-16T16:23:50.003487+00:00",
+      "last_seen": "2026-12-16T16:23:50.003487+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +223,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-16T01:40:21.634696+00:00",
-      "last_seen": "2026-12-16T01:40:21.634696+00:00",
+      "last_seen": "2026-12-16T16:23:50.003487+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +239,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-16T01:40:21.634696+00:00",
+      "last_seen": "2026-12-16T16:23:50.003487+00:00",
       "status": "active",
       "source": "ashby"
     },
