@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T11:59:09.153776+00:00",
+  "updated": "2026-12-18T11:41:55.339951+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 42,
-      "relevant": 7
+      "retrieved": 46,
+      "relevant": 2
     },
     {
       "source": "Michael Page",
@@ -16,7 +16,7 @@
     {
       "source": "UEFA",
       "state": "ok",
-      "retrieved": 2,
+      "retrieved": 3,
       "relevant": 0
     },
     {
@@ -27,7 +27,7 @@
     {
       "source": "Hawk-Eye Innovations (Sony Sports)",
       "state": "ok",
-      "retrieved": 14,
+      "retrieved": 13,
       "relevant": 1
     },
     {
@@ -51,7 +51,7 @@
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 182,
+      "retrieved": 183,
       "relevant": 0
     },
     {
@@ -75,19 +75,19 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 24,
+      "retrieved": 22,
       "relevant": 0
     },
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 51,
+      "retrieved": 61,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 131,
+      "retrieved": 130,
       "relevant": 0
     },
     {
@@ -164,22 +164,6 @@
   ],
   "jobs": [
     {
-      "id": "c2e49f1e5e0f76af48bb",
-      "company": "Global Sports Jobs",
-      "title": "Manager, Ticketing Strategy & Operations",
-      "url": "https://www.globalsportsjobs.com/jobs/ad7b2057-4681-4185-afcc-f9d0da826eb0",
-      "location": "Ireland",
-      "description": "Manager, Ticketing Strategy & Operations",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 97,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
       "id": "5254c578ffe7c650129b",
       "company": "NFL",
       "title": "Manager, Ticketing Strategy & Operations",
@@ -191,25 +175,9 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-18T11:41:55.339951+00:00",
       "status": "active",
       "source": "greenhouse"
-    },
-    {
-      "id": "cdd926d611b65d9ef61d",
-      "company": "Global Sports Jobs",
-      "title": "Events Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/928d85fa-56d7-4d56-b899-164d4357af83",
-      "location": "Switzerland",
-      "description": "Events Manager",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
-      "status": "active",
-      "source": "external"
     },
     {
       "id": "674b794e963743596d06",
@@ -223,23 +191,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-16T01:40:21.634696+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "caa121c36f76845bcd53",
-      "company": "Global Sports Jobs",
-      "title": "Lead League Operations Manager - Football Esports",
-      "url": "https://www.globalsportsjobs.com/jobs/a5c5519e-6d07-4948-8e4c-3a39efeafdc7",
-      "location": "United Kingdom",
-      "description": "Lead League Operations Manager - Football Esports",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-18T11:41:55.339951+00:00",
       "status": "active",
       "source": "external"
     },
@@ -255,39 +207,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "955bcb9a16cdf4e53b15",
-      "company": "Global Sports Jobs",
-      "title": "Sales & Event Manager - Excel London",
-      "url": "https://www.globalsportsjobs.com/jobs/d7443a1b-a54c-45ca-80cd-7e98effa8b6c",
-      "location": "United Kingdom",
-      "description": "Sales & Event Manager - Excel London",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "0311ef027b55d8569ab4",
-      "company": "Global Sports Jobs",
-      "title": "Senior Marketing Operations Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/30b920ab-c765-4e5a-b8f8-91cbef3c709c",
-      "location": "United Kingdom",
-      "description": "Senior Marketing Operations Manager",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-18T11:41:55.339951+00:00",
       "status": "active",
       "source": "external"
     },
@@ -303,7 +223,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-18T11:41:55.339951+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -370,6 +290,22 @@
       "last_seen": "2026-10-25T06:14:52.642410+00:00",
       "status": "not found in latest source",
       "source": "uefa"
+    },
+    {
+      "id": "c2e49f1e5e0f76af48bb",
+      "company": "Global Sports Jobs",
+      "title": "Manager, Ticketing Strategy & Operations",
+      "url": "https://www.globalsportsjobs.com/jobs/ad7b2057-4681-4185-afcc-f9d0da826eb0",
+      "location": "Ireland",
+      "description": "Manager, Ticketing Strategy & Operations",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 97,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "status": "not found in latest source",
+      "source": "external"
     },
     {
       "id": "9ef6e500e7ae8ffe4068",
@@ -580,6 +516,22 @@
       "source": "external"
     },
     {
+      "id": "cdd926d611b65d9ef61d",
+      "company": "Global Sports Jobs",
+      "title": "Events Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/928d85fa-56d7-4d56-b899-164d4357af83",
+      "location": "Switzerland",
+      "description": "Events Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "2e49841bbb7e11007a9b",
       "company": "Global Sports Jobs",
       "title": "Events Senior Manager",
@@ -640,6 +592,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-26T15:54:25.567251+00:00",
       "last_seen": "2026-11-30T17:35:44.807040+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "caa121c36f76845bcd53",
+      "company": "Global Sports Jobs",
+      "title": "Lead League Operations Manager - Football Esports",
+      "url": "https://www.globalsportsjobs.com/jobs/a5c5519e-6d07-4948-8e4c-3a39efeafdc7",
+      "location": "United Kingdom",
+      "description": "Lead League Operations Manager - Football Esports",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-17T11:59:09.153776+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
@@ -756,6 +724,22 @@
       "source": "external"
     },
     {
+      "id": "955bcb9a16cdf4e53b15",
+      "company": "Global Sports Jobs",
+      "title": "Sales & Event Manager - Excel London",
+      "url": "https://www.globalsportsjobs.com/jobs/d7443a1b-a54c-45ca-80cd-7e98effa8b6c",
+      "location": "United Kingdom",
+      "description": "Sales & Event Manager - Excel London",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-17T11:59:09.153776+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "f922d07ad84122a9f945",
       "company": "BDA Sports Partnerships",
       "title": "Sales Operations Supervisor",
@@ -848,6 +832,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-10-18T11:08:08.128015+00:00",
       "last_seen": "2026-10-19T06:19:23.136139+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "0311ef027b55d8569ab4",
+      "company": "Global Sports Jobs",
+      "title": "Senior Marketing Operations Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/30b920ab-c765-4e5a-b8f8-91cbef3c709c",
+      "location": "United Kingdom",
+      "description": "Senior Marketing Operations Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-17T11:59:09.153776+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
