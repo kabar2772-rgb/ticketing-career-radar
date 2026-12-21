@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T11:17:22.331040+00:00",
+  "updated": "2026-12-21T13:40:58.086894+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 46,
+      "retrieved": 47,
       "relevant": 2
     },
     {
@@ -51,7 +51,7 @@
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 183,
+      "retrieved": 182,
       "relevant": 0
     },
     {
@@ -93,7 +93,7 @@
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 46,
+      "retrieved": 45,
       "relevant": 1
     },
     {
@@ -127,9 +127,8 @@
     },
     {
       "source": "Kingston Stanley",
-      "state": "ok",
-      "retrieved": 0,
-      "relevant": 0
+      "state": "error",
+      "detail": "401 Client Error: Unauthorized for url: https://www.kingstonstanley.com/"
     },
     {
       "source": "Carter Murray",
@@ -175,7 +174,7 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-20T11:17:22.331040+00:00",
+      "last_seen": "2026-12-21T13:40:58.086894+00:00",
       "status": "active",
       "source": "greenhouse"
     },
@@ -191,7 +190,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-16T01:40:21.634696+00:00",
-      "last_seen": "2026-12-20T11:17:22.331040+00:00",
+      "last_seen": "2026-12-21T13:40:58.086894+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +206,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-20T11:17:22.331040+00:00",
+      "last_seen": "2026-12-21T13:40:58.086894+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +222,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-20T11:17:22.331040+00:00",
+      "last_seen": "2026-12-21T13:40:58.086894+00:00",
       "status": "active",
       "source": "ashby"
     },
