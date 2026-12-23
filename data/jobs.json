@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T13:04:13.904723+00:00",
+  "updated": "2026-12-23T12:47:28.153909+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
       "retrieved": 45,
-      "relevant": 3
+      "relevant": 2
     },
     {
       "source": "Michael Page",
@@ -51,7 +51,7 @@
     {
       "source": "Xsolla Dubai Events",
       "state": "ok",
-      "retrieved": 180,
+      "retrieved": 177,
       "relevant": 0
     },
     {
@@ -81,19 +81,19 @@
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 75,
+      "retrieved": 84,
       "relevant": 0
     },
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 129,
+      "retrieved": 130,
       "relevant": 0
     },
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 42,
+      "retrieved": 36,
       "relevant": 1
     },
     {
@@ -175,23 +175,23 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-22T13:04:13.904723+00:00",
+      "last_seen": "2026-12-23T12:47:28.153909+00:00",
       "status": "active",
       "source": "greenhouse"
     },
     {
-      "id": "674b794e963743596d06",
+      "id": "7ee3a4c88912ffff59f6",
       "company": "Global Sports Jobs",
-      "title": "Guest Experience Team Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/de1b50af-bda4-4e24-94cd-0df65dab4888",
+      "title": "Commercial Innovation Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/ce028ddc-81ad-4ae7-b61d-71dd0a5123f4",
       "location": "United Kingdom",
-      "description": "Guest Experience Team Manager",
+      "description": "Commercial Innovation Manager",
       "published": "",
       "visa": "Not specified — verify",
       "score": 81,
       "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-16T01:40:21.634696+00:00",
-      "last_seen": "2026-12-22T13:04:13.904723+00:00",
+      "first_seen": "2026-12-23T12:47:28.153909+00:00",
+      "last_seen": "2026-12-23T12:47:28.153909+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,23 +207,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-22T13:04:13.904723+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "de99c751fd2d0a637f00",
-      "company": "Global Sports Jobs",
-      "title": "Senior Commercial Insight Executive",
-      "url": "https://www.globalsportsjobs.com/jobs/f2cb1a64-f186-4e4d-bf47-e1b17e23c953",
-      "location": "United Kingdom",
-      "description": "Senior Commercial Insight Executive",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-22T13:04:13.904723+00:00",
-      "last_seen": "2026-12-22T13:04:13.904723+00:00",
+      "last_seen": "2026-12-23T12:47:28.153909+00:00",
       "status": "active",
       "source": "external"
     },
@@ -239,7 +223,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-22T13:04:13.904723+00:00",
+      "last_seen": "2026-12-23T12:47:28.153909+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -596,6 +580,22 @@
       "source": "external"
     },
     {
+      "id": "674b794e963743596d06",
+      "company": "Global Sports Jobs",
+      "title": "Guest Experience Team Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/de1b50af-bda4-4e24-94cd-0df65dab4888",
+      "location": "United Kingdom",
+      "description": "Guest Experience Team Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-16T01:40:21.634696+00:00",
+      "last_seen": "2026-12-22T13:04:13.904723+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "dce9420f4bcf8b9279f3",
       "company": "Global Sports Jobs",
       "title": "Head of Live Operations",
@@ -784,6 +784,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-12T06:50:02.066052+00:00",
       "last_seen": "2026-11-14T06:37:12.350183+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "de99c751fd2d0a637f00",
+      "company": "Global Sports Jobs",
+      "title": "Senior Commercial Insight Executive",
+      "url": "https://www.globalsportsjobs.com/jobs/f2cb1a64-f186-4e4d-bf47-e1b17e23c953",
+      "location": "United Kingdom",
+      "description": "Senior Commercial Insight Executive",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-22T13:04:13.904723+00:00",
+      "last_seen": "2026-12-22T13:04:13.904723+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
