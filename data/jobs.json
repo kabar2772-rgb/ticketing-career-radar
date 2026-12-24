@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T12:47:28.153909+00:00",
+  "updated": "2026-12-24T12:53:04.581450+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 45,
-      "relevant": 2
+      "retrieved": 42,
+      "relevant": 1
     },
     {
       "source": "Michael Page",
@@ -50,9 +50,8 @@
     },
     {
       "source": "Xsolla Dubai Events",
-      "state": "ok",
-      "retrieved": 177,
-      "relevant": 0
+      "state": "error",
+      "detail": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)"
     },
     {
       "source": "NFL UK & Ireland",
@@ -81,7 +80,7 @@
     {
       "source": "LA28",
       "state": "ok",
-      "retrieved": 84,
+      "retrieved": 85,
       "relevant": 0
     },
     {
@@ -93,7 +92,7 @@
     {
       "source": "NFL",
       "state": "ok",
-      "retrieved": 36,
+      "retrieved": 37,
       "relevant": 1
     },
     {
@@ -175,39 +174,23 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-23T12:47:28.153909+00:00",
+      "last_seen": "2026-12-24T12:53:04.581450+00:00",
       "status": "active",
       "source": "greenhouse"
     },
     {
-      "id": "7ee3a4c88912ffff59f6",
+      "id": "2c5305941761a0d68101",
       "company": "Global Sports Jobs",
-      "title": "Commercial Innovation Manager",
-      "url": "https://www.globalsportsjobs.com/jobs/ce028ddc-81ad-4ae7-b61d-71dd0a5123f4",
-      "location": "United Kingdom",
-      "description": "Commercial Innovation Manager",
+      "title": "Independent Non-Executive Director Commercial Strategy & Growth (Volunteer Role)",
+      "url": "https://www.globalsportsjobs.com/jobs/48c10c09-e20f-4c94-b636-2320f01ca72c",
+      "location": "Ireland",
+      "description": "Independent Non-Executive Director Commercial Strategy & Growth (Volunteer Role)",
       "published": "",
       "visa": "Not specified — verify",
-      "score": 81,
+      "score": 69,
       "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-23T12:47:28.153909+00:00",
-      "last_seen": "2026-12-23T12:47:28.153909+00:00",
-      "status": "active",
-      "source": "external"
-    },
-    {
-      "id": "650203a1ab1f47b6d471",
-      "company": "Global Sports Jobs",
-      "title": "Manager Registration & Database, Hospitality & Events",
-      "url": "https://www.globalsportsjobs.com/jobs/5699ebfe-d4d3-4f3a-b7e4-6de6c9bbe131",
-      "location": "United Kingdom",
-      "description": "Manager Registration & Database, Hospitality & Events",
-      "published": "",
-      "visa": "Not specified — verify",
-      "score": 81,
-      "salary": "Not disclosed / not parsed",
-      "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-23T12:47:28.153909+00:00",
+      "first_seen": "2026-12-24T12:53:04.581450+00:00",
+      "last_seen": "2026-12-24T12:53:04.581450+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +206,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-23T12:47:28.153909+00:00",
+      "last_seen": "2026-12-24T12:53:04.581450+00:00",
       "status": "active",
       "source": "ashby"
     },
@@ -436,6 +419,22 @@
       "source": "external"
     },
     {
+      "id": "7ee3a4c88912ffff59f6",
+      "company": "Global Sports Jobs",
+      "title": "Commercial Innovation Manager",
+      "url": "https://www.globalsportsjobs.com/jobs/ce028ddc-81ad-4ae7-b61d-71dd0a5123f4",
+      "location": "United Kingdom",
+      "description": "Commercial Innovation Manager",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-23T12:47:28.153909+00:00",
+      "last_seen": "2026-12-23T12:47:28.153909+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
       "id": "19d3c6959ca8d80dae4d",
       "company": "Global Sports Jobs",
       "title": "Commercial Planning Manager",
@@ -640,6 +639,22 @@
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-11-04T06:48:22.223203+00:00",
       "last_seen": "2026-11-16T07:49:27.418843+00:00",
+      "status": "not found in latest source",
+      "source": "external"
+    },
+    {
+      "id": "650203a1ab1f47b6d471",
+      "company": "Global Sports Jobs",
+      "title": "Manager Registration & Database, Hospitality & Events",
+      "url": "https://www.globalsportsjobs.com/jobs/5699ebfe-d4d3-4f3a-b7e4-6de6c9bbe131",
+      "location": "United Kingdom",
+      "description": "Manager Registration & Database, Hospitality & Events",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-17T11:59:09.153776+00:00",
+      "last_seen": "2026-12-23T12:47:28.153909+00:00",
       "status": "not found in latest source",
       "source": "external"
     },
