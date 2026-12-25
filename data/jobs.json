@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T12:53:04.581450+00:00",
+  "updated": "2026-12-25T12:44:32.459390+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 42,
-      "relevant": 1
+      "retrieved": 43,
+      "relevant": 2
     },
     {
       "source": "Michael Page",
@@ -50,8 +50,9 @@
     },
     {
       "source": "Xsolla Dubai Events",
-      "state": "error",
-      "detail": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)"
+      "state": "ok",
+      "retrieved": 177,
+      "relevant": 0
     },
     {
       "source": "NFL UK & Ireland",
@@ -103,8 +104,9 @@
     },
     {
       "source": "Robert Walters",
-      "state": "error",
-      "detail": "403 Client Error: Forbidden for url: https://www.robertwalters.ae/"
+      "state": "ok",
+      "retrieved": 0,
+      "relevant": 0
     },
     {
       "source": "Hays Middle East",
@@ -120,9 +122,8 @@
     },
     {
       "source": "Cooper Fitch",
-      "state": "ok",
-      "retrieved": 0,
-      "relevant": 0
+      "state": "error",
+      "detail": "HTTPSConnectionPool(host='www.cooperfitch.ae', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cooperfitch.ae', port=443) at 0x7f2c32d3c790>, 'Con"
     },
     {
       "source": "Kingston Stanley",
@@ -174,9 +175,25 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-24T12:53:04.581450+00:00",
+      "last_seen": "2026-12-25T12:44:32.459390+00:00",
       "status": "active",
       "source": "greenhouse"
+    },
+    {
+      "id": "395c6f83cf85462f852d",
+      "company": "Global Sports Jobs",
+      "title": "Lead - IBP Commercial & Financial Analyst (FTC - until end of 2027)",
+      "url": "https://www.globalsportsjobs.com/jobs/e3dd898d-9aaf-4d0c-b294-7680fb69e8c6",
+      "location": "Switzerland",
+      "description": "Lead - IBP Commercial & Financial Analyst (FTC - until end of 2027)",
+      "published": "",
+      "visa": "Not specified — verify",
+      "score": 81,
+      "salary": "Not disclosed / not parsed",
+      "first_seen": "2026-12-25T12:44:32.459390+00:00",
+      "last_seen": "2026-12-25T12:44:32.459390+00:00",
+      "status": "active",
+      "source": "external"
     },
     {
       "id": "2c5305941761a0d68101",
@@ -190,7 +207,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-24T12:53:04.581450+00:00",
-      "last_seen": "2026-12-24T12:53:04.581450+00:00",
+      "last_seen": "2026-12-25T12:44:32.459390+00:00",
       "status": "active",
       "source": "external"
     },
@@ -206,7 +223,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-24T12:53:04.581450+00:00",
+      "last_seen": "2026-12-25T12:44:32.459390+00:00",
       "status": "active",
       "source": "ashby"
     },
