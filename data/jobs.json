@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:44:32.459390+00:00",
+  "updated": "2026-12-26T12:00:26.404375+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
@@ -104,9 +104,8 @@
     },
     {
       "source": "Robert Walters",
-      "state": "ok",
-      "retrieved": 0,
-      "relevant": 0
+      "state": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.robertwalters.ae/"
     },
     {
       "source": "Hays Middle East",
@@ -122,8 +121,9 @@
     },
     {
       "source": "Cooper Fitch",
-      "state": "error",
-      "detail": "HTTPSConnectionPool(host='www.cooperfitch.ae', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cooperfitch.ae', port=443) at 0x7f2c32d3c790>, 'Con"
+      "state": "ok",
+      "retrieved": 0,
+      "relevant": 0
     },
     {
       "source": "Kingston Stanley",
@@ -175,7 +175,7 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2026-12-25T12:44:32.459390+00:00",
+      "last_seen": "2026-12-26T12:00:26.404375+00:00",
       "status": "active",
       "source": "greenhouse"
     },
@@ -191,7 +191,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-25T12:44:32.459390+00:00",
-      "last_seen": "2026-12-25T12:44:32.459390+00:00",
+      "last_seen": "2026-12-26T12:00:26.404375+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +207,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-24T12:53:04.581450+00:00",
-      "last_seen": "2026-12-25T12:44:32.459390+00:00",
+      "last_seen": "2026-12-26T12:00:26.404375+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +223,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2026-12-25T12:44:32.459390+00:00",
+      "last_seen": "2026-12-26T12:00:26.404375+00:00",
       "status": "active",
       "source": "ashby"
     },
