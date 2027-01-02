@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T14:03:05.931365+00:00",
+  "updated": "2027-01-02T12:43:09.168027+00:00",
   "sources": [
     {
       "source": "Global Sports Jobs",
       "state": "ok",
-      "retrieved": 38,
+      "retrieved": 39,
       "relevant": 3
     },
     {
@@ -74,7 +74,7 @@
     {
       "source": "AXS",
       "state": "ok",
-      "retrieved": 23,
+      "retrieved": 24,
       "relevant": 0
     },
     {
@@ -86,7 +86,7 @@
     {
       "source": "AEG Worldwide",
       "state": "ok",
-      "retrieved": 131,
+      "retrieved": 132,
       "relevant": 0
     },
     {
@@ -103,9 +103,8 @@
     },
     {
       "source": "Robert Walters",
-      "state": "ok",
-      "retrieved": 0,
-      "relevant": 0
+      "state": "error",
+      "detail": "403 Client Error: Forbidden for url: https://www.robertwalters.ae/"
     },
     {
       "source": "Hays Middle East",
@@ -175,7 +174,7 @@
       "score": 97,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-17T11:59:09.153776+00:00",
-      "last_seen": "2027-01-01T14:03:05.931365+00:00",
+      "last_seen": "2027-01-02T12:43:09.168027+00:00",
       "status": "active",
       "source": "greenhouse"
     },
@@ -191,7 +190,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-31T13:35:08.003953+00:00",
-      "last_seen": "2027-01-01T14:03:05.931365+00:00",
+      "last_seen": "2027-01-02T12:43:09.168027+00:00",
       "status": "active",
       "source": "external"
     },
@@ -207,7 +206,7 @@
       "score": 81,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-31T13:35:08.003953+00:00",
-      "last_seen": "2027-01-01T14:03:05.931365+00:00",
+      "last_seen": "2027-01-02T12:43:09.168027+00:00",
       "status": "active",
       "source": "external"
     },
@@ -223,7 +222,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-24T12:53:04.581450+00:00",
-      "last_seen": "2027-01-01T14:03:05.931365+00:00",
+      "last_seen": "2027-01-02T12:43:09.168027+00:00",
       "status": "active",
       "source": "external"
     },
@@ -239,7 +238,7 @@
       "score": 69,
       "salary": "Not disclosed / not parsed",
       "first_seen": "2026-12-10T21:31:04.408464+00:00",
-      "last_seen": "2027-01-01T14:03:05.931365+00:00",
+      "last_seen": "2027-01-02T12:43:09.168027+00:00",
       "status": "active",
       "source": "ashby"
     },
